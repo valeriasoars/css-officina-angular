@@ -1,0 +1,12 @@
+html {
+  height: 100%;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #20393d;
+  color: #d7d7d7;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
